@@ -1,0 +1,1041 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="src/output.css" rel="stylesheet" />
+    <title>Document</title>
+  </head>
+  <body class="overflow-x-hidden">
+    <!-- Navbar -->
+    <header class="bg-emerald-900 border-b-2 border-emerald-800">
+      <nav class="flex justify-between items-center w-full h-24 px-8 md:px-16">
+        <!-- Logo -->
+        <h1
+          class="text-3xl font-semibold text-white tracking-wide cursor-pointer relative after:content-[''] after:absolute after:left-1/2 after:bottom-0 after:w-0 after:h-[2px] after:bg-white after:transition-all after:duration-300 hover:after:left-0 hover:after:w-full"
+        >
+          Orologi
+        </h1>
+
+        <!-- Iconos -->
+        <div
+          class="hidden lg:flex items-center gap-4 px-4 py-2 rounded-full bg-emerald-800/70 border border-white/40 hover:bg-emerald-700/80 transition-all duration-300 shadow-lg"
+        >
+          <!-- Bolsa -->
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="currentColor"
+            class="w-6 h-6 text-white hover:scale-110 transition-transform"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M15.75 10.5V6a3.75 3.75 0 1 0-7.5 0v4.5m11.356-1.993 1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 0 1-1.12-1.243l1.264-12A1.125 1.125 0 0 1 5.513 7.5h12.974c.576 0 1.059.435 1.119 1.007Z"
+            />
+          </svg>
+
+          <!-- Corazón -->
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="currentColor"
+            class="w-6 h-6 text-white hover:scale-110 transition-transform"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z"
+            />
+          </svg>
+
+          <!-- Configuración -->
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="currentColor"
+            class="w-6 h-6 text-white hover:scale-110 transition-transform"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="m6.115 5.19.319 1.913A6 6 0 0 0 8.11 10.36L9.75 12l-.387.775c-.217.433-.132.956.21 1.298l1.348 1.348c.21.21.329.497.329.795v1.089c0 .426.24.815.622 1.006l.153.076c.433.217.956.132 1.298-.21l.723-.723a8.7 8.7 0 0 0 2.288-4.042 1.087 1.087 0 0 0-.358-1.099l-1.33-1.108c-.251-.21-.582-.299-.905-.245l-1.17.195a1.125 1.125 0 0 1-.98-.314l-.295-.295a1.125 1.125 0 0 1 0-1.591l.13-.132a1.125 1.125 0 0 1 1.3-.21l.603.302a.809.809 0 0 0 1.086-1.086L14.25 7.5l1.256-.837a4.5 4.5 0 0 0 1.528-1.732l.146-.292"
+            />
+          </svg>
+        </div>
+
+        <!-- Menú de enlaces -->
+        <ul
+          class="hidden md:flex gap-8 text-lg font-light text-white tracking-wide"
+        >
+          <li>
+            <a
+              href="#home"
+              class="relative after:content-[''] after:absolute after:left-1/2 after:bottom-0 after:w-0 after:h-[2px] after:bg-white after:transition-all after:duration-300 hover:after:left-0 hover:after:w-full"
+            >
+              Home
+            </a>
+          </li>
+          <li>
+            <a
+              href="#rolex"
+              class="relative after:content-[''] after:absolute after:left-1/2 after:bottom-0 after:w-0 after:h-[2px] after:bg-white after:transition-all after:duration-300 hover:after:left-0 hover:after:w-full"
+            >
+              Rolex
+            </a>
+          </li>
+          <li>
+            <a
+              href="#cartier"
+              class="relative after:content-[''] after:absolute after:left-1/2 after:bottom-0 after:w-0 after:h-[2px] after:bg-white after:transition-all after:duration-300 hover:after:left-0 hover:after:w-full"
+            >
+              Cartier
+            </a>
+          </li>
+          <li>
+            <a
+              href="#audemars"
+              class="relative after:content-[''] after:absolute after:left-1/2 after:bottom-0 after:w-0 after:h-[2px] after:bg-white after:transition-all after:duration-300 hover:after:left-0 hover:after:w-full"
+            >
+              Audemars Piguet
+            </a>
+          </li>
+          <li>
+            <a
+              href="#richard"
+              class="relative after:content-[''] after:absolute after:left-1/2 after:bottom-0 after:w-0 after:h-[2px] after:bg-white after:transition-all after:duration-300 hover:after:left-0 hover:after:w-full"
+            >
+              Richard Mille
+            </a>
+          </li>
+        </ul>
+
+        <!-- Botón menú móvil -->
+        <button class="md:hidden flex flex-col gap-1">
+          <span class="w-6 h-0.5 bg-white"></span>
+          <span class="w-6 h-0.5 bg-white"></span>
+          <span class="w-6 h-0.5 bg-white"></span>
+        </button>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="w-full">
+      <div class="relative whitespace-nowrap">
+        <img
+          src="assets/collection-rolex-watches-sky-dweller-m336935-0008-10152_rsa_cap_everose_42_carrousel_24_19_02_2024.avif"
+          alt="rolex sky-dweller"
+          class="w-full h-2/4 shadow-lg"
+        />
+
+        <div class="absolute top-2/4 left-24">
+          <h1
+            class="absolute text-black text-5xl font-bold text-center inline-block"
+          >
+            SKY-DWELLER
+          </h1>
+        </div>
+
+        <div class="absolute top-3/5 left-24">
+          <h1
+            class="absolute text-black text-3xl font-bold text-center inline-block"
+          >
+            Para quienes viajan por el mundo
+          </h1>
+        </div>
+        <div class="absolute top-4/6 left-24">
+          <a
+            class="absolute text-black text-2xl font-extralight text-center flex items-center gap-2 hover:text-gray-700 cursor-pointer"
+          >
+            Conoce mas sobre el
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="w-6 h-6"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="m8.25 4.5 7.5 7.5-7.5 7.5"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Content -->
+
+    <main class="bg-gradient-to-b from-gray-100 via-white to-white">
+      <section class="flex flex-col items-center text-center py-16 px-6">
+        <!-- Logo -->
+        <div class="mb-8">
+          <img
+            src="assets/Logo_Cartier_noir.png"
+            alt="Cartier Logo"
+            class="h-12 mx-auto"
+          />
+        </div>
+
+        <!-- Galería de imágenes -->
+        <div class="flex flex-wrap justify-center gap-6 max-w-5xl">
+          <div
+            class="relative group h-72 mb-2 border-2 border-gray-300 object-contain shadow-md rounded-xl hover:scale-105 transition-transform duration-300"
+          >
+            <img
+              src="assets/0JXTEJnlPEy87BEzZIcNdQ.png.scale.600.high.reloj-santos-de-cartier-acero.avif"
+              alt="Cartier Santos modelo 1"
+              class="h-72 object-contain shadow-md rounded-xl hover:scale-105 transition-transform duration-300"
+            />
+            <span
+              class="absolute opacity-0 group-hover:text-[rgb(80,49,10)] group-hover:opacity-100 transition-opacity duration-300 bottom-0 left-2 right-2 text-lg font-bold"
+              >Cartier Santos chocolate</span
+            >
+          </div>
+
+          <div
+            class="relative group h-72 mb-2 border-2 border-gray-300 object-contain shadow-md rounded-xl hover:scale-105 transition-transform duration-300"
+          >
+            <img
+              src="assets/2396702.png.scale.600.high.reloj-santos-de-cartier-acero.avif"
+              alt="Cartier Santos modelo 2"
+              class="h-72 object-contain shadow-md rounded-xl border-2 border-gray-300 hover:scale-105 transition-transform duration-300"
+            />
+            <span
+              class="absolute opacity-0 group-hover:text-[rgb(35,57,85)] group-hover:opacity-100 transition-opacity duration-300 bottom-0 left-2 right-2 text-lg font-bold"
+              >Cartier Santos Skeleton Zafiro</span
+            >
+          </div>
+
+          <div
+            class="relative group h-72 mb-2 border-2 border-gray-300 object-contain shadow-md rounded-xl hover:scale-105 transition-transform duration-300"
+          >
+            <img
+              src="assets/Pi5enXD5FkSq1MA2g1mw4Q.png.scale.600.high.reloj-santos-de-cartier-acero.avif"
+              alt="Cartier Santos modelo 3"
+              class="h-72 object-contain shadow-md rounded-xl border-2 border-gray-300 hover:scale-105 transition-transform duration-300"
+            />
+            <span
+              class="absolute opacity-0 group-hover:text-green-800 group-hover:opacity-100 transition-opacity duration-300 bottom-0 left-2 right-2 text-lg font-bold"
+            >
+              Cartier Santos Esmeralda</span
+            >
+          </div>
+
+          <div
+            class="relative group h-72 mb-2 border-2 border-gray-300 object-contain shadow-md rounded-xl hover:scale-105 transition-transform duration-300"
+          >
+            <img
+              src="assets/2396708.png.scale.600.high.reloj-esqueleto-santos-de-cartier-acero.avif"
+              alt="Cartier Santos modelo 4"
+              class="h-72 object-contain shadow-md rounded-xl border-2 border-gray-300 hover:scale-105 transition-transform duration-300"
+            />
+            <span
+              class="absolute opacity-0 group-hover:text-green-800 group-hover:opacity-100 transition-opacity duration-300 bottom-0 left-2 right-2 text-lg font-bold text-[rgb(245,245,243)]"
+            >
+              Cartier Santos Skeleton Esmeralda</span
+            >
+          </div>
+
+          <div
+            class="relative group h-72 mb-2 border-2 border-gray-300 object-contain shadow-md rounded-xl hover:scale-105 transition-transform duration-300"
+          >
+            <img
+              src="assets/CRW2SA0033.png.scale.768.high (1).avif"
+              alt=""
+              class="h-72 object-contain shadow-md rounded-xl border-2 border-gray-300 bg-[rgb(245,245,243)] hover:scale-105 transition-transform duration-300"
+            />
+            <span
+              class="absolute opacity-0 group-hover:text-yellow-500 group-hover:opacity-100 transition-opacity duration-300 bottom-0 left-2 right-2 text-lg font-bold text-[rgb(245,245,243)]"
+            >
+              Cartier Santos
+            </span>
+          </div>
+
+          <div
+            class="relative group h-72 mb-2 border-2 border-gray-300 object-contain shadow-md rounded-xl hover:scale-105 transition-transform duration-300"
+          >
+            <img
+              src="assets/CRWSSA0029.png.scale.768.high.avif"
+              alt=""
+              class="h-72 object-contain shadow-md rounded-xl border-2 border-gray-300 bg-[rgb(245,245,243)] hover:scale-105 transition-transform duration-300"
+            />
+            <span
+              class="absolute opacity-0 group-hover:text-gray-500 group-hover:opacity-100 transition-opacity duration-300 bottom-0 left-2 right-2 text-lg font-bold text-[rgb(245,245,243)]"
+            >
+              Cartier Santos ||
+            </span>
+          </div>
+        </div>
+
+        <!-- Descripción -->
+        <div class="max-w-2xl mt-12">
+          <h2 class="text-3xl font-semibold tracking-wide">
+            Santos de Cartier
+          </h2>
+          <p class="mt-4 text-gray-700 leading-relaxed">
+            El <span class="font-medium">Santos de Cartier</span> es un ícono de
+            la relojería moderna. Diseñado con líneas limpias y un estilo
+            atemporal, combina tradición y modernidad en cada detalle. Una pieza
+            que trasciende generaciones y refleja elegancia pura.
+          </p>
+        </div>
+      </section>
+
+      <!--section rolex-->
+      <section class="rolex bg-white flex flex-col items-center gap-20 py-16">
+        <!-- Logo -->
+        <div>
+          <img
+            src="assets/logoRolex.jpg"
+            alt="Rolex Logo"
+            class="h-20 mx-auto object-contain"
+          />
+        </div>
+
+        <!-- Rolex Land-Dweller -->
+        <article
+          class="relative w-[95vw] border border-sky-600 rounded-2xl overflow-hidden shadow-2xl"
+        >
+          <img
+            src="assets/hero-rolex-landdweller.avif"
+            alt="Rolex Land-Dweller"
+            class="w-full h-[50rem] object-cover"
+          />
+
+          <!-- Círculos decorativos -->
+          <div
+            class="absolute top-[40%] right-[15%] w-56 h-56 bg-amber-500/30 rounded-full blur-3xl"
+          ></div>
+          <div
+            class="absolute top-[65%] right-[30%] w-48 h-48 bg-amber-500/20 rounded-full blur-2xl"
+          ></div>
+
+          <!-- Contenido principal -->
+          <div
+            class="absolute inset-0 flex flex-col justify-center px-10 md:px-32 text-neutral-900"
+          >
+            <h2 class="text-5xl md:text-7xl font-bold drop-shadow-xl">
+              Rolex Land-Dweller
+            </h2>
+            <div class="w-28 border-t-4 border-amber-400 my-6"></div>
+            <p
+              class="text-xl md:text-2xl max-w-2xl leading-relaxed mb-10 backdrop-blur-sm bg-white/40 p-3 rounded-lg"
+            >
+              Reinventar el presente para escribir el futuro. Con un calibre a
+              la vanguardia de la innovación y un diseño único, el Oyster
+              Perpetual Land-Dweller, presentado en 2025, marca un hito
+              fundamental en la historia de los relojes Rolex.
+            </p>
+            <a
+              href="#coleccion"
+              class="bg-amber-500 hover:bg-amber-600 text-black font-semibold px-8 py-4 rounded-full shadow-lg transition-all duration-500 transform hover:scale-105 w-fit"
+            >
+              Ver colección
+            </a>
+          </div>
+        </article>
+
+        <!-- Rolex DateJust -->
+        <article
+          class="relative w-[95vw] border border-emerald-800 rounded-2xl overflow-hidden shadow-2xl"
+        >
+          <img
+            src="assets/hero-date-just.avif"
+            alt="Rolex DateJust"
+            class="w-full h-[50rem] object-cover saturate-110 contrast-125"
+          />
+
+          <!-- Círculos decorativos -->
+          <div
+            class="absolute top-[35%] right-[20%] w-56 h-56 bg-emerald-500/30 rounded-full blur-2xl"
+          ></div>
+          <div
+            class="absolute top-[60%] right-[35%] w-48 h-48 bg-emerald-500/20 rounded-full blur-2xl"
+          ></div>
+
+          <!-- Contenido principal -->
+          <div
+            class="absolute inset-0 flex flex-col justify-center px-10 md:px-32 text-gray-900"
+          >
+            <h2 class="text-5xl md:text-7xl font-bold drop-shadow-xl">
+              DateJust
+            </h2>
+            <div class="w-28 border-t-4 border-emerald-500 my-6"></div>
+            <p
+              class="text-xl md:text-2xl max-w-2xl leading-relaxed mb-10 backdrop-blur-sm bg-white/40 p-3 rounded-lg"
+            >
+              Cualquier día puede impactar nuestras vidas para siempre y allanar
+              el camino para nuevas aspiraciones. Desde su creación en 1945, el
+              Datejust continúa reinventándose mientras simboliza la definición
+              de elegancia clásica de Rolex.
+            </p>
+            <a
+              href="#coleccion"
+              class="bg-emerald-600 hover:bg-emerald-700 text-white font-semibold px-8 py-4 rounded-full shadow-lg transition-all duration-500 transform hover:scale-105 w-fit"
+            >
+              Ver colección
+            </a>
+          </div>
+        </article>
+
+        <!-- Rolex DeepSea -->
+        <article
+          class="relative w-[95vw] border border-blue-800 rounded-2xl overflow-hidden shadow-2xl"
+        >
+          <img
+            src="assets/hero-deepsea-rolex.avif"
+            alt="Rolex DeepSea"
+            class="w-full h-[50rem] object-cover"
+          />
+
+          <!-- Círculos decorativos -->
+          <div
+            class="absolute top-[40%] right-[15%] w-56 h-56 bg-blue-500/30 rounded-full blur-2xl"
+          ></div>
+          <div
+            class="absolute top-[65%] right-[30%] w-48 h-48 bg-blue-500/20 rounded-full blur-2xl"
+          ></div>
+
+          <!-- Contenido principal -->
+          <div
+            class="absolute inset-0 flex flex-col justify-center px-10 md:px-32 text-white"
+          >
+            <h2 class="text-5xl md:text-7xl font-bold drop-shadow-2xl">
+              DeepSea
+            </h2>
+            <div class="w-28 border-t-4 border-white my-6"></div>
+            <p
+              class="text-xl md:text-2xl max-w-2xl leading-relaxed mb-10 backdrop-blur-sm bg-black/30 p-3 rounded-lg"
+            >
+              Una pieza que desafía las profundidades del océano y los límites
+              de la relojería moderna. El Rolex DeepSea combina resistencia,
+              precisión y un diseño que refleja el espíritu aventurero de la
+              marca.
+            </p>
+            <a
+              href="#coleccion"
+              class="bg-white hover:bg-blue-700 hover:text-white text-blue-800 font-semibold px-8 py-4 rounded-full shadow-lg transition-all duration-500 transform hover:scale-105 w-fit"
+            >
+              Ver colección
+            </a>
+          </div>
+        </article>
+      </section>
+
+      <!--Audemars Piguet -->
+
+      <section
+        class="bg-gradient-to-b from-[#0e0e0e] via-[#1a1a1a] to-[#0e0e0e] py-12 text-white"
+      >
+        <div class="max-w-7xl mx-auto px-4 flex flex-col items-center">
+          <!-- Logo principal -->
+          <img
+            src="svg/audemars-piguet-logo-white.svg"
+            alt="Audemars Piguet logo"
+            class="h-12 mb-12"
+          />
+
+          <h2
+            class="text-4xl font-serif font-semibold text-[#dcdcdc] mb-2 tracking-wide"
+          >
+            Colección Royal Oak
+          </h2>
+
+          <p class="text-[#bfa76f] font-medium text-lg mb-14">
+            “La armonía entre la precisión y la elegancia”
+          </p>
+
+          <!-- Contenedor GRID -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+            <!-- === CARD 1 === -->
+            <article
+              class="group relative rounded-2xl overflow-hidden border border-gray-700 bg-[rgb(245,245,243)] hover:shadow-[20px_20px_45px_rgba(191,167,111,0.2)] transition-all duration-500 cursor-pointer"
+            >
+              <img
+                src="assets/royal-oak-turbillon.avif"
+                alt="Royal Oak Tourbillon"
+                class="rounded-2xl w-full"
+              />
+
+              <!-- Overlay hover -->
+              <div
+                class="absolute inset-0 bg-black/0 group-hover:bg-black/90 transition duration-300 border-transparent group-hover:border-amber-700 border-4 rounded-2xl"
+              ></div>
+
+              <!-- Logo mini -->
+              <img
+                src="svg/audemars-piguet-logo-mini-white.svg"
+                alt=""
+                class="w-12 h-12 absolute top-4 left-0 right-0 mx-auto opacity-0 group-hover:opacity-100 transition duration-300 z-10"
+              />
+
+              <!-- Descripción -->
+              <p
+                class="absolute text-center text-base font-bold opacity-0 top-1/4 group-hover:opacity-100 group-hover:text-gray-300 transition duration-300 z-10 px-4"
+              >
+                Caja de acero inoxidable, cristal y fondo de zafiro con
+                tratamiento antirreflejos.
+              </p>
+
+              <!-- Nombre y subtítulo -->
+              <h3
+                class="absolute text-center right-0 left-0 bottom-20 opacity-0 group-hover:opacity-100 text-white text-xl font-semibold transition duration-300 z-10"
+              >
+                Royal Oak Tourbillon
+              </h3>
+              <span
+                class="absolute bottom-10 opacity-0 text-center right-0 left-0 group-hover:opacity-100 text-white font-bold transition duration-300 z-10"
+              >
+                Tourbillon Volante Automático
+              </span>
+            </article>
+
+            <!-- === CARD 2 === -->
+            <article
+              class="group relative rounded-2xl overflow-hidden border border-gray-700 bg-[rgb(245,245,243)] hover:shadow-[20px_20px_45px_rgba(191,167,111,0.2)] transition-all duration-500 cursor-pointer"
+            >
+              <img
+                src="assets/royal-oak-blue.avif"
+                alt="Royal Oak Blue"
+                class="rounded-2xl w-full"
+              />
+              <div
+                class="absolute inset-0 bg-black/0 group-hover:bg-black/90 transition duration-300 border-transparent group-hover:border-sky-600 border-4 rounded-2xl"
+              ></div>
+              <img
+                src="svg/audemars-piguet-logo-mini-white.svg"
+                alt=""
+                class="w-12 h-12 absolute top-4 left-0 right-0 mx-auto opacity-0 group-hover:opacity-100 transition duration-300 z-10"
+              />
+              <p
+                class="absolute text-center text-base font-bold opacity-0 top-1/4 group-hover:opacity-100 group-hover:text-gray-300 transition duration-300 z-10 px-4"
+              >
+                Conectando pasado y presente, este reloj de inspiración vintage
+                rinde un último tributo al Calibre 5135.
+              </p>
+              <h3
+                class="absolute bottom-20 text-center right-0 left-0 opacity-0 group-hover:opacity-100 text-white text-xl font-semibold transition duration-300 z-10"
+              >
+                Royal Oak
+              </h3>
+              <span
+                class="absolute bottom-10 text-center right-0 left-0 opacity-0 group-hover:opacity-100 text-white font-bold transition duration-300 z-10"
+              >
+                Tourbillon Volante Automático
+              </span>
+            </article>
+
+            <!-- === CARD 3 === -->
+            <article
+              class="group relative rounded-2xl overflow-hidden border border-gray-700 bg-[rgb(245,245,243)] hover:shadow-[20px_20px_45px_rgba(191,167,111,0.2)] transition-all duration-500 cursor-pointer"
+            >
+              <img
+                src="assets/royal-oak-dark.avif"
+                alt="Royal Oak Dark"
+                class="rounded-2xl w-full"
+              />
+              <div
+                class="absolute inset-0 bg-black/0 group-hover:bg-black/90 transition duration-300 border-transparent group-hover:border-yellow-500 border-4 rounded-2xl"
+              ></div>
+              <img
+                src="svg/audemars-piguet-logo-mini-white.svg"
+                alt=""
+                class="w-12 h-12 absolute top-4 left-0 right-0 mx-auto opacity-0 group-hover:opacity-100 transition duration-300 z-10"
+              />
+              <p
+                class="absolute text-center text-base font-bold opacity-0 top-1/4 group-hover:opacity-100 group-hover:text-gray-300 transition duration-300 z-10 px-4"
+              >
+                Conectando pasado y presente, este reloj de inspiración vintage
+                rinde un último tributo al Calibre 5135.
+              </p>
+              <h3
+                class="absolute bottom-20 text-center right-0 left-0 opacity-0 group-hover:opacity-100 text-white text-xl font-semibold transition duration-300 z-10"
+              >
+                Royal Oak Tourbillon
+              </h3>
+              <span
+                class="absolute bottom-10 text-center right-0 left-0 opacity-0 group-hover:opacity-100 text-white font-bold transition duration-300 z-10"
+              >
+                Tourbillon Volante Automático
+              </span>
+            </article>
+
+            <!-- === CARD 4 === -->
+            <article
+              class="group relative rounded-2xl overflow-hidden border border-gray-700 bg-[rgb(245,245,243)] hover:shadow-[20px_20px_45px_rgba(191,167,111,0.2)] transition-all duration-500 cursor-pointer"
+            >
+              <img
+                src="assets/royal-oak-blanco.avif"
+                alt="Royal Oak Dark"
+                class="rounded-2xl w-full"
+              />
+              <div
+                class="absolute inset-0 bg-black/0 group-hover:bg-black/90 transition duration-300 border-transparent group-hover:border-yellow-500 border-4 rounded-2xl"
+              ></div>
+              <img
+                src="svg/audemars-piguet-logo-mini-white.svg"
+                alt=""
+                class="w-12 h-12 absolute top-4 left-0 right-0 mx-auto opacity-0 group-hover:opacity-100 transition duration-300 z-10"
+              />
+              <p
+                class="absolute text-center text-base font-bold opacity-0 top-1/4 group-hover:opacity-100 group-hover:text-gray-300 transition duration-300 z-10 px-4"
+              >
+                Conectando pasado y presente, este reloj de inspiración vintage
+                rinde un último tributo al Calibre 5135.
+              </p>
+              <h3
+                class="absolute text-center left-0 right-0 bottom-20 opacity-0 group-hover:opacity-100 text-white text-xl font-semibold transition duration-300 z-10"
+              >
+                Royal Oak Tourbillon
+              </h3>
+              <span
+                class="absolute left-0 right-0 text-center bottom-10 opacity-0 group-hover:opacity-100 text-white font-bold transition duration-300 z-10"
+              >
+                Tourbillon Volante Automático
+              </span>
+            </article>
+
+            <!-- === CARD 5 === -->
+            <article
+              class="group relative rounded-2xl overflow-hidden border border-gray-700 bg-[rgb(245,245,243)] hover:shadow-[20px_20px_45px_rgba(191,167,111,0.2)] transition-all duration-500 cursor-pointer"
+            >
+              <img
+                src="assets/royal-oak-cuero.avif"
+                alt="Royal Oak Cuero"
+                class="rounded-2xl w-full"
+              />
+              <div
+                class="absolute inset-0 bg-black/0 group-hover:bg-black/90 transition duration-300 border-transparent group-hover:border-yellow-500 border-4 rounded-2xl"
+              ></div>
+              <img
+                src="svg/audemars-piguet-logo-mini-white.svg"
+                alt=""
+                class="w-12 h-12 absolute top-4 left-0 right-0 mx-auto opacity-0 group-hover:opacity-100 transition duration-300 z-10"
+              />
+              <p
+                class="absolute text-center text-base font-bold opacity-0 top-1/4 group-hover:opacity-100 group-hover:text-gray-300 transition duration-300 z-10 px-4"
+              >
+                Conectando pasado y presente, este reloj de inspiración vintage
+                rinde un último tributo al Calibre 5135.
+              </p>
+              <h3
+                class="absolute text-center left-0 right-0 bottom-20 opacity-0 group-hover:opacity-100 text-white text-xl font-semibold transition duration-300 z-10"
+              >
+                Royal Oak Tourbillon
+              </h3>
+              <span
+                class="absolute left-0 right-0 text-center bottom-10 opacity-0 group-hover:opacity-100 text-white font-bold transition duration-300 z-10"
+              >
+                Tourbillon Volante Automático
+              </span>
+            </article>
+
+            <!-- === CARD 6 === -->
+            <article
+              class="group relative rounded-2xl overflow-hidden border border-gray-700 bg-[rgb(245,245,243)] hover:shadow-[20px_20px_45px_rgba(191,167,111,0.2)] transition-all duration-500 cursor-pointer"
+            >
+              <img
+                src="assets/royal-oak-goldwhite.avif"
+                alt="Royal Oak Gold White"
+                class="rounded-2xl w-full"
+              />
+              <div
+                class="absolute inset-0 bg-black/0 group-hover:bg-black/90 transition duration-300 border-transparent group-hover:border-yellow-500 border-4 rounded-2xl"
+              ></div>
+              <img
+                src="svg/audemars-piguet-logo-mini-white.svg"
+                alt=""
+                class="w-12 h-12 absolute top-4 left-0 right-0 mx-auto opacity-0 group-hover:opacity-100 transition duration-300 z-10"
+              />
+              <p
+                class="absolute text-center text-base font-bold opacity-0 top-1/4 group-hover:opacity-100 group-hover:text-gray-300 transition duration-300 z-10 px-4"
+              >
+                Conectando pasado y presente, este reloj de inspiración vintage
+                rinde un último tributo al Calibre 5135.
+              </p>
+              <h3
+                class="absolute text-center left-0 right-0 bottom-20 opacity-0 group-hover:opacity-100 text-white text-xl font-semibold transition duration-300 z-10"
+              >
+                Royal Oak Tourbillon
+              </h3>
+              <span
+                class="absolute left-0 right-0 text-center bottom-10 opacity-0 group-hover:opacity-100 text-white font-bold transition duration-300 z-10"
+              >
+                Tourbillon Volante Automático
+              </span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Richard Mille -->
+
+      <section
+        class="relative flex justify-center items-center p-16 bg-gradient-to-b from-black via-zinc-900 to-black overflow-hidden transition-all duration-700 w-full section-richard"
+      >
+        <div
+          class="max-w-8xl w-full mx-auto px-8 flex flex-col items-center relative z-10"
+        >
+          <img
+            src="svg/richard-logo.svg"
+            alt=""
+            class="border-2 w-fit h-7 mb-12 bg-white rounded-lg p-1"
+          />
+          <h2
+            class="mt-2 text-4xl font-serif font-semibold text-[#dcdcdc] mb-2 tracking-wide"
+          >
+            Los más vendidos
+          </h2>
+
+          <p class="text-gray-300 font-medium text-lg mb-14">
+            "Innovación y lujo en cada detalle"
+          </p>
+          <!-- contenedor de cards -->
+          <div
+            class="text-white flex flex-wrap justify-around relative w-full mx-auto gap-10"
+          >
+            <!-- card 1 -->
+            <div
+              class="relative flex flex-col items-center p-4 group cursor-pointer w-[22%] min-w-[250px] card-1"
+            >
+              <img
+                src="assets/richard-ferrari-front.avif"
+                alt="RM Ferrari"
+                class="h-80 rounded-lg z-10 group-hover:opacity-0 transition-opacity duration-400"
+              />
+              <img
+                src="assets/richard-ferrari-back.avif"
+                alt=""
+                class="absolute opacity-0 group-hover:opacity-100 transition-opacity duration-300 h-96 rounded-lg"
+              />
+              <p
+                class="absolute text-center left-0 right-0 -bottom-2 text-white text-xl font-semibold transition duration-300 z-30"
+              >
+                RM UP-01 FERRARI
+              </p>
+            </div>
+
+            <!-- card 2 -->
+            <div
+              class="flex relative flex-col items-center p-4 group cursor-pointer card-2 w-[22%] min-w-[250px]"
+            >
+              <img
+                src="assets/RM-66-front.avif"
+                alt="RM66"
+                class="h-80 rounded-lg z-10 group-hover:opacity-0 transition-opacity duration-400"
+              />
+              <img
+                src="assets/RM66_back.png"
+                alt=""
+                class="absolute opacity-0 group-hover:opacity-100 transition-opacity duration-300 h-96 rounded-lg"
+              />
+              <p
+                class="absolute text-center left-0 right-0 -bottom-2 text-white text-xl font-semibold transition duration-300 z-30"
+              >
+                RM 66 Manual Winding
+              </p>
+            </div>
+            <!-- card 3 -->
+            <div
+              class="card-3 flex relative flex-col items-center p-4 group cursor-pointer card-2 w-[22%] min-w-[250px]"
+            >
+              <img
+                src="assets/RM-35-03-2-front.png"
+                alt=""
+                class="h-80 rounded-lg z-10 group-hover:opacity-0 transition-opacity duration-400"
+              />
+              <img
+                src="assets/RM-35-03-back.png"
+                alt=""
+                class="absolute opacity-0 group-hover:opacity-100 transition-opacity duration-300 h-96 rounded-lg"
+              />
+              <p
+                class="absolute text-center left-0 right-0 -bottom-2 text-white text-xl font-semibold transition duration-300 z-30"
+              >
+                RM-35-03 blue-sky
+              </p>
+            </div>
+            <!-- card 4 -->
+            <div
+              class="card-4 flex relative flex-col items-center p-4 group cursor-pointer w-[22%] min-w-[250px]"
+            >
+              <img
+                src="assets/RM-74-FRONT.avif"
+                alt=""
+                class="h-80 rounded-lg z-10 group-hover:opacity-0 transition-opacity duration-400"
+              />
+              <img
+                src="assets/RM-74-BACK.avif"
+                alt=""
+                class="absolute opacity-0 group-hover:opacity-100 transition-opacity duration-300 h-96 rounded-lg"
+              />
+              <p
+                class="absolute text-center left-0 right-0 -bottom-2 text-white text-xl font-semibold transition duration-300 z-30"
+              >
+                RM-35-03 blue-sky
+              </p>
+            </div>
+
+            <!-- card 5 -->
+            <div
+              class="card-4 flex relative flex-col items-center p-4 group cursor-pointer w-[22%] card-5 min-w-[250px]"
+            >
+              <img
+                src="assets/RM07-02-F24-FRONT.png"
+                alt=""
+                class="h-80 rounded-lg z-10 group-hover:opacity-0 transition-opacity duration-400"
+              />
+              <img
+                src="assets/RM07-02-24-BACK.png"
+                alt=""
+                class="absolute opacity-0 group-hover:opacity-100 transition-opacity duration-300 h-96 rounded-lg"
+              />
+              <p
+                class="absolute text-center left-0 right-0 -bottom-2 text-white text-xl font-semibold transition duration-300 z-30"
+              >
+                RM-35-03 blue-sky
+              </p>
+            </div>
+
+            <!-- card 6 -->
+            <div
+              class="card-4 flex relative flex-col items-center p-4 group cursor-pointer w-[22%] card-6 min-w-[250px]"
+            >
+              <img
+                src="assets/RM-88-FRONT.avif"
+                alt=""
+                class="h-80 rounded-lg z-10 group-hover:opacity-0 transition-opacity duration-400"
+              />
+              <img
+                src="assets/RM88-back.png"
+                alt=""
+                class="absolute opacity-0 group-hover:opacity-100 transition-opacity duration-300 h-96 rounded-lg"
+              />
+              <p
+                class="absolute text-center left-0 right-0 -bottom-2 text-white text-xl font-semibold transition duration-300 z-30"
+              >
+                RM-35-03 blue-sky
+              </p>
+            </div>
+
+            <!-- card 7 -->
+
+            <div
+              class="card-4 flex relative flex-col items-center p-4 group cursor-pointer w-[22%] card-7 min-w-[250px]"
+            >
+              <img
+                src="assets/RM-1702-FRONT.avif"
+                alt=""
+                class="h-80 rounded-lg z-10 group-hover:opacity-0 transition-opacity duration-400"
+              />
+              <img
+                src="assets/RM-1702-BACK.png"
+                alt=""
+                class="absolute opacity-0 group-hover:opacity-100 transition-opacity duration-300 h-96 rounded-lg"
+              />
+              <p
+                class="absolute text-center left-0 right-0 -bottom-2 text-white text-xl font-semibold transition duration-300 z-30"
+              >
+                RM-35-03 blue-sky
+              </p>
+            </div>
+
+            <!-- card 8 -->
+
+            <div
+              class="card-4 flex relative flex-col items-center p-4 group cursor-pointer w-[22%] card-8 min-w-[250px]"
+            >
+              <img
+                src="assets/RM07-FRONT.avif"
+                alt=""
+                class="h-80 rounded-lg z-10 group-hover:opacity-0 transition-opacity duration-400"
+              />
+              <img
+                src="assets/RM07-BACK.avif"
+                alt=""
+                class="absolute opacity-0 group-hover:opacity-100 transition-opacity duration-300 h-96 rounded-lg"
+              />
+              <p
+                class="absolute text-center left-0 right-0 -bottom-2 text-white text-xl font-semibold transition duration-300 z-30"
+              >
+                RM-35-03 blue-sky
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="border-t border-amber-500 w-full"></div>
+      <div
+        class="bg-gradient-to-b from-black via-neutral-900 to-neutral-900 h-20"
+      ></div>
+
+      <footer
+        class="bg-neutral-900 text-gray-300 py-16 px-6 md:px-16 lg:px-32 pt-4"
+      >
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+          <!-- LOGO Y DESCRIPCIÓN -->
+          <div>
+            <h2 class="text-3xl font-bold text-white tracking-wide mb-4">
+              Orologi
+            </h2>
+            <p class="text-gray-400 leading-relaxed">
+              Orologi es la fusión entre precisión y arte. Un espacio dedicado a
+              los relojes que definen el tiempo, la elegancia y la innovación.
+            </p>
+            <div class="flex gap-4 mt-6">
+              <a href="#" class="text-gray-400 hover:text-white transition">
+                <i class="fa-brands fa-facebook-f text-xl"></i>
+              </a>
+              <a href="#" class="text-gray-400 hover:text-white transition">
+                <i class="fa-brands fa-instagram text-xl"></i>
+              </a>
+              <a href="#" class="text-gray-400 hover:text-white transition">
+                <i class="fa-brands fa-x-twitter text-xl"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- ENLACES RÁPIDOS -->
+          <div>
+            <h3 class="text-lg font-semibold text-white mb-4">Explorar</h3>
+            <ul class="space-y-2">
+              <li>
+                <a href="#coleccion" class="hover:text-amber-400 transition"
+                  >Colecciones</a
+                >
+              </li>
+              <li>
+                <a href="#novedades" class="hover:text-amber-400 transition"
+                  >Novedades</a
+                >
+              </li>
+              <li>
+                <a href="#historia" class="hover:text-amber-400 transition"
+                  >Nuestra Historia</a
+                >
+              </li>
+              <li>
+                <a href="#contacto" class="hover:text-amber-400 transition"
+                  >Contacto</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- SERVICIOS -->
+          <div>
+            <h3 class="text-lg font-semibold text-white mb-4">Servicios</h3>
+            <ul class="space-y-2">
+              <li>
+                <a href="#" class="hover:text-amber-400 transition"
+                  >Reparación y Mantenimiento</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-amber-400 transition"
+                  >Garantía Internacional</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-amber-400 transition"
+                  >Personalización</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-amber-400 transition"
+                  >Asesoría de Coleccionistas</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- CONTACTO -->
+          <div>
+            <h3 class="text-lg font-semibold text-white mb-4">Contáctanos</h3>
+            <ul class="space-y-3">
+              <li class="flex items-center gap-2">
+                <i class="fa-solid fa-location-dot text-amber-400"></i>
+                <span>Santiago, Chile</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <i class="fa-solid fa-envelope text-amber-400"></i>
+                <span>contacto@orologi.cl</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <i class="fa-solid fa-phone text-amber-400"></i>
+                <span>+56 9 1234 5678</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- DIVISOR -->
+        <div
+          class="border-t border-gray-700 mt-16 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500"
+        >
+          <p>© 2025 Orologi. Todos los derechos reservados.</p>
+          <p>
+            Diseñado con <span class="text-amber-400">⌚</span> por
+            <span class="text-gray-300 font-medium">Orologi Studio</span>
+          </p>
+        </div>
+      </footer>
+
+      <style>
+        /* Fondo base */
+        .section-richard {
+          background-color: #000;
+          transition: background-image 0.8s ease, opacity 0.8s ease;
+          background-size: cover;
+          background-position: center;
+        }
+
+        /* Si se hace hover a la PRIMERA card */
+        .section-richard:has(.card-1:hover) {
+          background-image: url("assets/-rm-ferrari.avif");
+        }
+
+        /* Si se hace hover a la SEGUNDA card */
+        .section-richard:has(.card-2:hover) {
+          background-image: url("assets/cover66-rm.avif");
+        }
+
+        /* Si se hace hover a la TERCERA card */
+        .section-richard:has(.card-3:hover) {
+          background-image: url("assets/RM35-03_cover.avif");
+        }
+        /* Si se hace hover a la CUARTA card */
+        .section-richard:has(.card-4:hover) {
+          background-image: url("assets/RM-74-COVER.avif");
+        }
+        /* Si se hace hover a la QUINTA card */
+        .section-richard:has(.card-5:hover) {
+          background-image: url("assets/RM-cover070224.avif");
+        }
+        /* Si se hace hover a la sexta card */
+        .section-richard:has(.card-6:hover) {
+          background-image: url("assets/RM-COVER-88.avif");
+        }
+        /* Si se hace hover a la septima card */
+        .section-richard:has(.card-7:hover) {
+          background-image: url("assets/RM-COVER-1702.avif");
+        }
+        /* Si se hace hover a la octava card */
+        .section-richard:has(.card-8:hover) {
+          background-image: url("assets/RM07-COVER.avif");
+        }
+      </style>
+    </main>
+  </body>
+</html>
